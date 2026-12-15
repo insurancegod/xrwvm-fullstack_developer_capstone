@@ -69,5 +69,16 @@ def initiate():
             defaults={"type": ctype, "year": year},
         )
 
+    _ensure_superuser()
+
     print(f"Populate: {CarMake.objects.count()} makes, "
           f"{CarModel.objects.count()} models.")
+
+
+def _ensure_superuser():
+    """Create the `root` admin user when missing (idempotent)."""
+    from django.contrib.auth.models import User
+    if not User.objects.filter(username="root").exists():
+        User.objects.create_superuser(
+            "root", "root@example.com",
+            os.environ.get("DJANGO_SUPERUSER_PASSWORD", "RootPass123!"))
