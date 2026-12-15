@@ -134,5 +134,13 @@ MEDIA_URL = '/media/'
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
-STATICFILES_DIRS = []
+STATICFILES_DIRS = [
+    # Static pages assets (style.css, images) shared with the Django templates
+    os.path.join(BASE_DIR, 'frontend', 'static'),
+]
+
+# Serve the built React bundle (/static/js/main.*.js etc.) when present.
+_REACT_BUILD_STATIC = os.path.join(BASE_DIR, 'frontend', 'build', 'static')
+if os.path.isdir(_REACT_BUILD_STATIC):
+    STATICFILES_DIRS.append(_REACT_BUILD_STATIC)
 
