@@ -1,0 +1,2 @@
+$ curl -s -X POST http://localhost:8000/djangoapp/login -H 'Content-Type: application/json' -d '{"userName":"warren","password":"Graham123!"}' -c /tmp/cj.txt
+{"userName": "warren", "status": "Authenticated"}

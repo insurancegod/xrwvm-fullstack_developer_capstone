@@ -1,0 +1,2 @@
+$ curl -s http://localhost:8000/djangoapp/dealer/15
+{"status": 200, "dealer": [{"_id": "6b217daf1550eed4fdef8624", "id": 15, "city": "San Antonio", "state": "Texas", "address": "5057 Pankratz Hill", "zip": "78225", "lat": "29.3875", "long": "-98.5245", "short_name": "Tempsoft", "full_name": "Tempsoft Car Dealership", "__v": 0}]}

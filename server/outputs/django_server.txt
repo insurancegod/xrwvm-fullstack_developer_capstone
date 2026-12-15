@@ -1,0 +1,59 @@
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+December 15, 2026 - 17:59:21
+Django version 6.1.4, using settings 'djangoproj.settings'
+Starting WSGI development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.1/howto/deployment/
+[15/Dec/2026 17:59:26] "GET / HTTP/1.1" 200 2876
+Not Found: /health
+[15/Dec/2026 17:59:43] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:00:13] "GET /health HTTP/1.1" 404 3978
+[15/Dec/2026 18:00:32] "POST /djangoapp/login HTTP/1.1" 200 49
+[15/Dec/2026 18:00:32] "GET /djangoapp/logout HTTP/1.1" 200 61
+[15/Dec/2026 18:00:33] "GET /djangoapp/reviews/dealer/15 HTTP/1.1" 200 865
+[15/Dec/2026 18:00:33] "GET /djangoapp/get_dealers HTTP/1.1" 200 12500
+[15/Dec/2026 18:00:33] "GET /djangoapp/dealer/15 HTTP/1.1" 200 278
+[15/Dec/2026 18:00:33] "GET /djangoapp/get_dealers/Kansas HTTP/1.1" 200 271
+[15/Dec/2026 18:00:33] "GET /djangoapp/get_cars HTTP/1.1" 200 4346
+Not Found: /health
+[15/Dec/2026 18:00:43] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:01:13] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:01:43] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:02:13] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:02:43] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:03:13] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:03:43] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:04:13] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:04:43] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:05:13] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:05:43] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:06:13] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:06:43] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:07:13] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:07:43] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:08:13] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:08:43] "GET /health HTTP/1.1" 404 3978
+Not Found: /health
+[15/Dec/2026 18:09:13] "GET /health HTTP/1.1" 404 3978
